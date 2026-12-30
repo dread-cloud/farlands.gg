@@ -330,6 +330,16 @@
         square(pen, at(x, y), size * .86, "#fffaf0", alpha);
       });
     },
+    embers() {
+      const ember = () => ({ age: 0, life: between(1.6, 3.6), lean: between(-1, 1), size: between(.0016, .0036), sway: between(0, 6) });
+      const embers = Array.from({ length: 34 }, () => ({ ...ember(), age: between(0, 2) }));
+      return (pen, at, unit, step, t) => embers.forEach((s, i) => {
+        s.age += step;
+        if (s.age > s.life) { embers[i] = ember(); return; }
+        const up = s.age / s.life;
+        square(pen, at(.523 + s.lean * (.012 + .05 * up) + Math.sin(t * 1.6 + s.sway) * .006 * up, .86 - up * .5), s.size * unit, up < .4 ? "#ffd76a" : "#ff9a3c", Math.sin(Math.PI * up));
+      });
+    },
     trail() {
       const spark = () => ({ along: Math.random() ** 1.4, age: 0, life: between(.5, 1.6), size: between(.0018, .0048),
         dx: between(-.012, .004), dy: between(.004, .035), colour: ["#fff", "#fff1b8", "#ffd76a"][Math.floor(between(0, 3))] });
