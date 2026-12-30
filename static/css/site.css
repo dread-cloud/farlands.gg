@@ -12,7 +12,7 @@
   --body: "Inter", "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
   --gutter: 16px; --r-s: 8px; --r-m: 16px; --r-l: 16px;
   --section-y: 64px; --header-h: 80px;
-  --bedrock: url("../images/floor.svg");
+  --bedrock: url("../images/bedrock.png");
 }
 .day { --sky: #b1c8f2; --sky-end: #fff; }
 .dusk { --sky: #ffc65c; --sky-end: #fff; }
