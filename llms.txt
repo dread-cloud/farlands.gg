@@ -1,33 +1,33 @@
 # farlands
 
-> farlands is a Java Edition Minecraft server with one continuing world: a permanent homeland and a changing frontier. it opens in 2027 at farlands.gg.
+> farlands is a Minecraft server for Java Edition, opening in 2027. the homeland stays forever and the farlands around it change. join at farlands.gg.
 
 ## pages
 
-- [the world](https://farlands.gg/world/): how the farlands Minecraft server's world is arranged: a permanent homeland, frontier sectors that may be regenerated, and sectors preserved for good.
-- [farlands gateway](https://farlands.gg/gateway/): the software farlands is developing. releasing 2027.
-- [staff](https://farlands.gg/staff/)
+- [the world](https://farlands.gg/world/): how the world works on the farlands Minecraft server: a homeland that stays forever, and the farlands around it that can be reset.
+- [farlands gateway](https://farlands.gg/gateway/): the software we're making. releasing 2027.
+- [careers](https://farlands.gg/careers/)
 - [store](https://farlands.gg/store/)
 
 ## questions
 
 ### what is the farlands Minecraft server?
 
-farlands is a Minecraft server for Java Edition with one continuing world. it has a permanent homeland and a frontier that may change over time.
+it's a Minecraft server for Java Edition where everyone plays in one world. there's a homeland that stays forever, and the farlands around it can change.
 
 ### what is the address of the farlands server?
 
-the address is farlands.gg. the server is not open yet. it opens in 2027.
+farlands.gg. it isn't open yet, we're opening in 2027.
 
 ### will the farlands world be reset?
 
-the homeland is intended to be permanent. frontier sectors may be regenerated, and there is no mandatory reset cadence. any scheduled change will be announced through our official channels.
+not the homeland, we plan to keep that forever. parts of the farlands can be reset, and we'll tell you on our Discord before that happens.
 
 ### can Bedrock Edition players join?
 
-not at present. farlands is planned for Java Edition.
+not right now. we're only planning for Java Edition.
 
 ### what are the far lands in Minecraft?
 
-the far lands were broken terrain that generated about 12,550,821 blocks from the centre of the world in versions of Minecraft before Beta 1.8. the server takes its name from them.
+they're broken terrain from old versions of Minecraft, before Beta 1.8. if you walked about 12,550,821 blocks from the middle of the world, the land turned into huge walls and holes. that's where our name comes from.
 

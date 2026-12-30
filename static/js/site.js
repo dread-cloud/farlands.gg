@@ -439,9 +439,9 @@
     news: [".page-title h1", 50, "peek"],
     gateway: [".flow", 84, "peek"],
     changelog: [".footer", 14, "peek"],
-    world: ["#frontier .art", 88, "walk"],
+    world: ["#farlands .art", 88, "walk"],
     statistics: [".panel", 82, "walk"],
-    staff: [".page-title h1", 50, "walk"],
+    careers: [".page-title h1", 50, "walk"],
     store: [".store-lead", 9, "walk"],
   };
   const images = new URL("../images/", document.currentScript?.src || $("script[src*='site.js']").src);
