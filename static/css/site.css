@@ -81,11 +81,11 @@ main:focus { outline: 0; box-shadow: none; }
 /* ---------- sky and clouds */
 .sky { position: relative; background: linear-gradient(var(--sky) 35%, var(--sky-end) 95%); }
 .sky > :not(.clouds) { position: relative; }
-.clouds { position: absolute; inset: 0 0 auto; height: 300px; overflow: hidden; -webkit-mask: linear-gradient(#000 45%, transparent); mask: linear-gradient(#000 45%, transparent); }
+.clouds { position: absolute; inset: 0 0 auto; height: 300px; overflow: hidden; -webkit-mask: linear-gradient(rgb(0 0 0 / .2), #000 30%, #000 80%, transparent); mask: linear-gradient(rgb(0 0 0 / .2), #000 30%, #000 80%, transparent); }
 .clouds div { display: flex; width: max-content; animation: drift 240s linear infinite; }
-.clouds img { width: 1600px; max-width: none; flex: none; margin-top: -30px; }
+.clouds img { width: 1600px; max-width: none; flex: none; margin-top: -70px; }
 .clouds div { opacity: .8; }
-.night .clouds { opacity: .2; }
+.night .clouds { opacity: .34; }
 @keyframes drift { to { transform: translateX(-50%); } }
 
 /* ---------- artwork slots */
@@ -319,7 +319,7 @@ a.announce:hover span { background-size: 100% 2px; }
   .arrows button { width: 96px; height: 96px; }
   .arrows .chev { width: 20px; height: 28px; }
   .clouds { height: 394px; }
-  .clouds img { width: 2400px; margin-top: -60px; }
+  .clouds img { width: 2400px; margin-top: -112px; }
   .page-title { padding: 208px 80px 160px; }
   .page-title h1 { font-size: 64px; line-height: 1; }
   .page-title p { font-size: 20px; }
